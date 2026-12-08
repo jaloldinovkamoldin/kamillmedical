@@ -1,0 +1,171 @@
+
+:root{
+ --bg:#f5f9fd;
+ --card:#ffffff;
+ --text:#122b45;
+ --muted:#718399;
+ --blue:#1479d4;
+ --cyan:#20c4d8;
+ --dark:#092c4b;
+ --line:#e3edf5;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Inter,sans-serif;background:var(--bg);color:var(--text);transition:.3s;overflow-x:hidden}
+a{text-decoration:none;color:inherit}
+button,input,select,textarea{font:inherit}
+button{cursor:pointer}
+.header{height:82px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;background:#fff;position:sticky;top:0;z-index:100;box-shadow:0 5px 25px #163e5c0b}
+.logo{font-size:23px;font-weight:900;color:var(--dark);letter-spacing:-1px}
+.logo span{color:var(--blue)}
+.logo small{display:block;font-size:8px;letter-spacing:3px;color:var(--muted);margin-top:4px}
+nav{display:flex;gap:23px}
+nav a{font-size:11px;font-weight:700;color:#63758a;transition:.2s}
+nav a:hover{color:var(--blue)}
+.header-actions{display:flex;align-items:center;gap:10px}
+.icon-btn,.menu-btn{width:40px;height:40px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--dark)}
+.header-appointment{padding:13px 17px;background:var(--blue);color:#fff;border-radius:8px;font-size:11px;font-weight:800;transition:.25s}
+.header-appointment:hover{background:var(--dark);transform:translateY(-3px)}
+.menu-btn{display:none}
+.hero{padding:85px 9%;min-height:600px;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:50px;background:linear-gradient(110deg,#eaf5ff,#f8fbff)}
+.eyebrow{font-size:10px;font-weight:900;letter-spacing:2px;color:var(--blue)}
+.hero h1{font-size:clamp(40px,5.2vw,67px);line-height:1.13;letter-spacing:-2.5px;margin:22px 0}
+.hero h1 span,.section-heading h2 span,.nurse-content h2 span,.program-content h2 span,.discount-section h2 span,.appointment-info h2 span,.contact-section h2 span{color:var(--blue)}
+.hero-content>p,.section-heading>p,.nurse-content>p,.program-content>p,.discount-section>div>p,.appointment-info>p,.contact-section>p{color:var(--muted);font-size:13px;line-height:1.9}
+.hero-buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:15px 22px;border-radius:9px;border:1px solid transparent;font-size:11px;font-weight:900;transition:.25s}
+.btn-primary{background:linear-gradient(110deg,#1479d4,#20c4d8);color:white;box-shadow:0 8px 20px #1479d42c}
+.btn-primary:hover{transform:translateY(-4px);box-shadow:0 12px 27px #1479d450}
+.btn-primary:active{transform:scale(.96)}
+.btn-outline{background:white;color:var(--blue);border-color:#c8dfef}
+.btn-outline:hover{border-color:var(--blue);background:#eaf5ff;transform:translateY(-3px)}
+.hero-stats{display:flex;gap:38px;margin-top:42px}
+.hero-stats strong,.hero-stats small{display:block}
+.hero-stats strong{font-size:26px;color:var(--blue)}
+.hero-stats small{font-size:10px;color:var(--muted);margin-top:5px}
+.hero-image{height:400px;position:relative}
+.hero-image>img{width:100%;height:100%;object-fit:cover;border-radius:25px;box-shadow:0 25px 60px #19496c20}
+.hero-badge{position:absolute;bottom:22px;left:-20px;background:white;padding:17px 22px;border-radius:12px;color:var(--blue);box-shadow:0 10px 35px #0002;font-size:22px}
+.hero-badge b{font-size:13px}
+.hero-badge small{display:block;font-size:10px;color:var(--muted);margin-left:35px}
+.carousel-section{padding:65px 8%}
+.carousel{position:relative;overflow:hidden;border-radius:20px;box-shadow:0 15px 40px #17466b12}
+.carousel-track{display:flex;transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+.carousel-slide{min-width:100%;height:350px;padding:35px 8%;display:flex;align-items:center;justify-content:space-between;gap:30px;background:linear-gradient(110deg,#dceeff,#edf9ff)}
+.carousel-slide.slide-two{background:linear-gradient(110deg,#dff5f4,#effbfa)}
+.carousel-slide.slide-three{background:linear-gradient(110deg,#e7e8ff,#f4f4ff)}
+.carousel-slide img{width:44%;height:270px;object-fit:cover;border-radius:15px}
+.carousel-slide>div{max-width:420px}
+.carousel-slide h2{font-size:clamp(24px,3.2vw,38px);line-height:1.2;margin:17px 0}
+.carousel-slide p{color:var(--muted);font-size:13px;margin-bottom:23px}
+.carousel-arrow{position:absolute;top:45%;width:42px;height:42px;border:0;border-radius:50%;background:white;color:var(--blue);box-shadow:0 5px 15px #0002;z-index:2;transition:.2s}
+.carousel-arrow:hover{background:var(--blue);color:white;transform:scale(1.1)}
+.carousel-arrow.prev{left:15px}
+.carousel-arrow.next{right:15px}
+.carousel-dots{position:absolute;bottom:15px;left:50%;transform:translateX(-50%);display:flex;gap:8px}
+.carousel-dots button{width:9px;height:9px;border:0;border-radius:10px;background:#9cb3c9;transition:.2s}
+.carousel-dots button.active{width:25px;background:var(--blue)}
+.section{padding:80px 8%}
+.section-heading{text-align:center;max-width:650px;margin:0 auto 38px}
+.section-heading h2,.nurse-content h2,.program-content h2,.discount-section h2,.appointment-info h2,.contact-section h2{font-size:clamp(28px,4vw,39px);margin:14px 0}
+.service-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}
+.service-card{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:23px;transition:.3s}
+.service-card:hover{transform:translateY(-7px);border-color:#80c4f0;box-shadow:0 15px 35px #17466b12}
+.service-icon{width:52px;height:52px;background:#eaf5ff;border-radius:14px;display:grid;place-items:center;font-size:25px;margin-bottom:18px}
+.service-card h3{font-size:14px;margin-bottom:9px}
+.service-card p{font-size:10px;color:var(--muted);line-height:1.8;min-height:38px}
+.service-card button{margin-top:17px;border:0;background:none;color:var(--blue);font-weight:800;font-size:10px}
+.doctors-section{padding:80px 8%;background:#edf5fc}
+.doctor-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.doctor-card{background:white;border-radius:15px;overflow:hidden;box-shadow:0 8px 25px #17466b0c;transition:.3s}
+.doctor-card:hover{transform:translateY(-7px);box-shadow:0 18px 35px #17466b1c}
+.doctor-card img{width:100%;height:220px;object-fit:cover;object-position:center 30%}
+.doctor-info{padding:17px}
+.doctor-info h3{font-size:14px}
+.doctor-info .specialty{font-size:10px;color:var(--blue);font-weight:800;margin:8px 0}
+.doctor-info p{font-size:10px;color:var(--muted);line-height:1.8}
+.doctor-info button{margin-top:13px;width:100%;padding:11px;border:1px solid #c9e2f5;background:#eff8ff;color:var(--blue);border-radius:7px;font-size:10px;font-weight:800;transition:.2s}
+.doctor-info button:hover{background:var(--blue);color:white}
+.nurse-section{padding:90px 9%;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.nurse-image img,.program-image img{width:100%;height:410px;object-fit:cover;border-radius:20px;box-shadow:0 20px 40px #163e5c18}
+.nurse-content>p,.program-content>p{margin-bottom:23px}
+.nurse-point{font-size:12px;margin:15px 0;color:var(--text)}
+.nurse-point:first-letter{color:var(--blue)}
+.nurse-content .btn{margin-top:20px}
+.program-section{padding:75px 9%;background:#eaf5ff;display:grid;grid-template-columns:1fr .9fr;gap:55px;align-items:center}
+.program-steps{margin-top:25px}
+.program-steps>div{display:flex;gap:17px;align-items:center;margin:17px 0}
+.program-steps>div>b{width:40px;height:40px;display:grid;place-items:center;background:var(--blue);color:white;border-radius:10px}
+.program-steps strong,.program-steps small{display:block}
+.program-steps strong{font-size:12px}
+.program-steps small{font-size:10px;color:var(--muted);margin-top:5px}
+.medical-note{display:block;color:#7c8fa3;font-size:10px;line-height:1.7;margin-top:20px}
+.achievements{padding:80px 8%}
+.achievement-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}
+.achievement-card{padding:27px 20px;border-radius:13px;background:white;border:1px solid var(--line)}
+.achievement-card>span{font-size:30px}
+.achievement-card h3{font-size:13px;margin:17px 0 9px}
+.achievement-card p{font-size:10px;color:var(--muted);line-height:1.8}
+.discount-section{margin:20px 8% 75px;padding:55px 7%;border-radius:20px;background:linear-gradient(110deg,#103d65,#1479d4);color:white;display:flex;align-items:center;justify-content:space-between;gap:30px;overflow:hidden}
+.discount-section .eyebrow{color:#8beeff}
+.discount-section h2 span{color:#8beeff}
+.discount-section>div>p{color:#d5e9f9;margin-bottom:22px}
+.discount-visual{font-size:120px;position:relative;color:#c8f4ff}
+.discount-visual b{position:absolute;top:0;right:-20px;background:#fff;color:var(--blue);font-size:21px;padding:15px;border-radius:50%;transform:rotate(12deg)}
+.appointment-section{padding:85px 9%;background:#eaf5fc;display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:start}
+.appointment-info>p{margin-bottom:25px}
+.appointment-detail{margin:18px 0;font-size:12px;color:#46637e}
+.appointment-form{background:white;padding:30px;border-radius:16px;box-shadow:0 15px 40px #17466b12}
+.appointment-form h3{font-size:18px;margin-bottom:20px}
+.appointment-form>input,.appointment-form>select,.appointment-form>textarea{width:100%;padding:14px;margin-bottom:12px;border:1px solid var(--line);border-radius:8px;background:#f9fbfe;color:#29435d;outline:none;font-size:11px}
+.appointment-form input:focus,.appointment-form select:focus,.appointment-form textarea:focus{border-color:var(--blue)}
+.appointment-form textarea{min-height:75px;resize:vertical}
+.consent{display:flex;gap:8px;align-items:flex-start;font-size:10px;color:var(--muted);line-height:1.6}
+.consent input{margin-top:2px}
+.full-btn{width:100%;margin-top:17px}
+.contact-section{text-align:center;padding:80px 10%}
+.contact-section .btn{margin-top:22px}
+footer{padding:30px 8%;background:#092c4b;color:white;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+footer .logo{color:white}
+footer p,footer>a:last-child{font-size:10px;color:#b6cce0}
+.toast{position:fixed;bottom:25px;right:25px;z-index:200;background:#092c4b;color:white;padding:16px 23px;border-radius:10px;box-shadow:0 10px 30px #0003;opacity:0;transform:translateY(20px);pointer-events:none;transition:.3s;font-size:12px;max-width:320px}
+.toast.show{opacity:1;transform:translateY(0)}
+body.dark{--bg:#0c1725;--card:#14263a;--text:#edf5ff;--muted:#a2b5ca;--line:#263c52}
+body.dark .header,body.dark .appointment-form,body.dark .doctor-card,body.dark .achievement-card{background:#14263a;color:var(--text)}
+body.dark .hero,body.dark .doctors-section,body.dark .program-section,body.dark .appointment-section{background:#102034}
+body.dark .carousel-slide{filter:brightness(.8)}
+body.dark .icon-btn{background:#14263a;color:white}
+body.dark .appointment-form input,body.dark .appointment-form select,body.dark .appointment-form textarea{background:#0c1725;color:white}
+body.dark .doctor-info button{background:#173b5d;color:#b9e4ff}
+body.dark .service-icon{background:#1c3954}
+@media(max-width:1100px){
+nav{gap:12px}
+nav a{font-size:10px}
+.service-grid,.doctor-grid,.achievement-grid{grid-template-columns:repeat(3,1fr)}
+}
+@media(max-width:760px){
+.header{padding:0 5%;height:72px}
+nav{display:none;position:absolute;top:72px;left:0;width:100%;padding:25px;background:var(--card);flex-direction:column;gap:20px}
+nav.open{display:flex}
+.menu-btn{display:block}
+.header-appointment{display:none}
+.hero{grid-template-columns:1fr;padding:60px 7%;text-align:center}
+.hero-image{height:300px}
+.hero-stats{justify-content:center;gap:23px}
+.hero-buttons{justify-content:center}
+.carousel-section,.section,.doctors-section,.achievements{padding:55px 5%}
+.carousel-slide{height:auto;min-height:450px;flex-direction:column;padding:25px;text-align:center}
+.carousel-slide img{width:100%;height:210px}
+.service-grid,.doctor-grid,.achievement-grid{grid-template-columns:repeat(2,1fr)}
+.nurse-section,.program-section,.appointment-section{grid-template-columns:1fr;padding:60px 6%;gap:30px}
+.nurse-image img,.program-image img{height:280px}
+.discount-section{margin:25px 5%;padding:35px 25px;flex-direction:column;align-items:flex-start}
+.discount-visual{align-self:center;font-size:90px}
+footer{flex-direction:column;text-align:center}
+}
+@media(max-width:430px){
+.service-grid,.doctor-grid,.achievement-grid{grid-template-columns:1fr}
+.hero h1{font-size:39px}
+.hero-stats{gap:16px}
+.hero-stats strong{font-size:21px}
+}

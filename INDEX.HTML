@@ -1,0 +1,223 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Medicare Premium Hospital — zamonaviy tibbiy xizmatlar va professional shifokorlar.">
+<title>MEDICARE PREMIUM HOSPITAL</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="header">
+  <a href="#home" class="logo">MEDI<span>CARE</span><small>PREMIUM HOSPITAL</small></a>
+
+  <nav id="navbar">
+    <a href="#home">Bosh sahifa</a>
+    <a href="#services">Xizmatlar</a>
+    <a href="#doctors">Doktorlar</a>
+    <a href="#nurses">Hamshiralar</a>
+    <a href="#achievements">Yutuqlar</a>
+    <a href="#contact">Aloqa</a>
+  </nav>
+
+  <div class="header-actions">
+    <button id="themeBtn" class="icon-btn">☀</button>
+    <a href="#appointment" class="header-appointment">Qabulga yozilish ↗</a>
+    <button id="menuBtn" class="menu-btn">☰</button>
+  </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-content">
+    <span class="eyebrow">✦ SOG‘LOM HAYOT SARI BIRINCHI QADAM</span>
+    <h1>Sizning sog‘lig‘ingiz — <span>bizning ustuvorligimiz.</span></h1>
+    <p>Zamonaviy tibbiy xizmatlar, malakali mutaxassislar va har bir bemorga individual e'tibor.</p>
+    <div class="hero-buttons">
+      <a href="#appointment" class="btn btn-primary">Qabulga yozilish ↗</a>
+      <a href="#services" class="btn btn-outline">Xizmatlarimiz</a>
+    </div>
+    <div class="hero-stats">
+      <div><strong>12+</strong><small>Tibbiy yo‘nalish</small></div>
+      <div><strong>24/7</strong><small>Yordam xizmati</small></div>
+      <div><strong>1:1</strong><small>Hamshira xizmati</small></div>
+    </div>
+  </div>
+  <div class="hero-image">
+    <img src="https://images.unsplash.com/photo-1551601651-2a8555f1a136?w=1000" alt="Zamonaviy shifoxona">
+    <div class="hero-badge">✚ <b>MEDICARE</b><small>Professional care</small></div>
+  </div>
+</section>
+
+<!-- CAROUSEL -->
+<section class="carousel-section">
+  <div class="carousel" id="carousel">
+    <div class="carousel-track" id="carouselTrack">
+      <article class="carousel-slide slide-one">
+        <img src="https://images.unsplash.com/photo-1584982751601-97dcc096659c?w=900" alt="Shifokor bemorni tekshirmoqda">
+        <div><span class="eyebrow">01 — PROFESSIONAL CARE</span>
+          <h2>Har bir bemorga individual e'tibor</h2>
+          <p>Siz uchun shaxsiy davolanish va kuzatuv rejasi.</p>
+          <a href="#nurses" class="btn btn-primary">Batafsil ↗</a>
+        </div>
+      </article>
+      <article class="carousel-slide slide-two">
+        <img src="https://images.unsplash.com/photo-1551076805-e1869033e561?w=900" alt="Tibbiy laboratoriya">
+        <div><span class="eyebrow">02 — MODERN TECHNOLOGY</span>
+          <h2>Zamonaviy diagnostika markazi</h2>
+          <p>Tekshiruv va tashxis uchun zamonaviy yondashuv.</p>
+          <a href="#services" class="btn btn-primary">Xizmatlarni ko‘rish ↗</a>
+        </div>
+      </article>
+      <article class="carousel-slide slide-three">
+        <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=900" alt="Tibbiy maslahat">
+        <div><span class="eyebrow">03 — EXPERT DOCTORS</span>
+          <h2>Tajribali mutaxassislar jamoasi</h2>
+          <p>Har bir yo‘nalishda professional tibbiy maslahat.</p>
+          <a href="#doctors" class="btn btn-primary">Doktorlarni ko‘rish ↗</a>
+        </div>
+      </article>
+    </div>
+    <button class="carousel-arrow prev" id="prevSlide">❮</button>
+    <button class="carousel-arrow next" id="nextSlide">❯</button>
+    <div class="carousel-dots" id="carouselDots"></div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section" id="services">
+  <div class="section-heading">
+    <span class="eyebrow">OUR MEDICAL DEPARTMENTS</span>
+    <h2>Tibbiy <span>yo‘nalishlarimiz</span></h2>
+    <p>Turli kasalliklarni aniqlash, davolash va profilaktika qilish bo‘yicha mutaxassislar.</p>
+  </div>
+  <div class="service-grid" id="serviceGrid"></div>
+</section>
+
+<!-- DOCTORS -->
+<section class="doctors-section" id="doctors">
+  <div class="section-heading">
+    <span class="eyebrow">OUR PROFESSIONAL TEAM</span>
+    <h2>Bizning <span>doktorlarimiz</span></h2>
+    <p>Mutaxassislar, tajriba va professional yondashuv.</p>
+  </div>
+  <div class="doctor-grid" id="doctorGrid"></div>
+</section>
+
+<!-- PERSONAL NURSE -->
+<section class="nurse-section" id="nurses">
+  <div class="nurse-image">
+    <img src="https://images.unsplash.com/photo-1584515933487-779824d29309?w=900" alt="Hamshira bemorga yordam bermoqda">
+  </div>
+  <div class="nurse-content">
+    <span class="eyebrow">PERSONAL NURSING CARE</span>
+    <h2>Har bir bemorga <span>alohida hamshira</span></h2>
+    <p>Statsionar xizmatga qabul qilingan bemorga imkoniyat va navbatchilik jadvaliga muvofiq alohida mas'ul hamshira biriktiriladi.</p>
+    <div class="nurse-point">✓ Bemor holatini muntazam kuzatish</div>
+    <div class="nurse-point">✓ Shifokor belgilagan muolajalarni bajarish</div>
+    <div class="nurse-point">✓ Dori-darmon qabulini nazorat qilish</div>
+    <div class="nurse-point">✓ Bemor va yaqinlariga ma'lumot berish</div>
+    <a href="#appointment" class="btn btn-primary">Hamshira xizmati haqida ↗</a>
+  </div>
+</section>
+
+<!-- 15 DAY PROGRAM -->
+<section class="program-section">
+  <div class="program-content">
+    <span class="eyebrow">INDIVIDUAL RECOVERY PROGRAM</span>
+    <h2>15 kunlik <span>kuzatuv dasturi</span></h2>
+    <p>Shifokor tavsiyasiga ko‘ra tuziladigan individual reja. Davolanish muddati bemorning tashxisi va sog‘lig‘i holatiga bog‘liq.</p>
+    <div class="program-steps">
+      <div><b>01</b><span><strong>1–3 kun</strong><small>Dastlabki tekshiruv va tashxis</small></span></div>
+      <div><b>02</b><span><strong>4–7 kun</strong><small>Individual davolash rejasi</small></span></div>
+      <div><b>03</b><span><strong>8–12 kun</strong><small>Holatni kuzatish va baholash</small></span></div>
+      <div><b>04</b><span><strong>13–15 kun</strong><small>Qayta ko‘rik va keyingi tavsiyalar</small></span></div>
+    </div>
+    <small class="medical-note">* Bu namunaviy kuzatuv jadvali. Barcha kasalliklar 15 kunda tuzalishi kafolatlanmaydi.</small>
+  </div>
+  <div class="program-image">
+    <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=900" alt="Shifokor bemorni tekshirmoqda">
+  </div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section class="achievements" id="achievements">
+  <div class="section-heading">
+    <span class="eyebrow">OUR ACHIEVEMENTS</span>
+    <h2>Bizning <span>yutuqlarimiz</span></h2>
+    <p>Professional rivojlanish, malaka oshirish va tibbiy sifat.</p>
+  </div>
+  <div class="achievement-grid">
+    <div class="achievement-card"><span>🏆</span><h3>Malaka oshirish</h3><p>Shifokorlarning doimiy kasbiy rivojlanishi.</p></div>
+    <div class="achievement-card"><span>🎓</span><h3>Ilmiy ta'lim</h3><p>Ilmiy seminar va konferensiyalarda ishtirok.</p></div>
+    <div class="achievement-card"><span>🔬</span><h3>Zamonaviy texnologiya</h3><p>Diagnostika usullarini takomillashtirish.</p></div>
+    <div class="achievement-card"><span>🤝</span><h3>Bemorlar e'tibori</h3><p>Individual xizmat va tibbiy muloqot.</p></div>
+  </div>
+  <p class="medical-note">* Ushbu yutuqlar bo‘limi namuna. Haqiqiy sertifikatlar va mukofotlar bilan tasdiqlangandan keyin joylashtirilishi kerak.</p>
+</section>
+
+<!-- DISCOUNTS -->
+<section class="discount-section" id="discounts">
+  <div>
+    <span class="eyebrow">SPECIAL HEALTH OFFERS</span>
+    <h2>Salomatligingiz uchun <span>maxsus takliflar</span></h2>
+    <p>Tanlangan diagnostika va profilaktik tekshiruv paketlariga maxsus chegirmalar.</p>
+    <a href="#appointment" class="btn btn-primary">Taklifdan foydalanish ↗</a>
+  </div>
+  <div class="discount-visual">✚<b>-20%</b></div>
+</section>
+
+<!-- APPOINTMENT -->
+<section class="appointment-section" id="appointment">
+  <div class="appointment-info">
+    <span class="eyebrow">BOOK AN APPOINTMENT</span>
+    <h2>Doktor qabuliga <span>yoziling</span></h2>
+    <p>Ma'lumotlaringizni kiriting. Administrator siz bilan bog‘lanib, qabul vaqtini kelishadi.</p>
+    <div class="appointment-detail">📞 Telefon: +998 90 000 00 00</div>
+    <div class="appointment-detail">🕒 Ish vaqti: Dushanba – Shanba</div>
+    <div class="appointment-detail">✚ Individual bemor parvarishi</div>
+  </div>
+  <form id="appointmentForm" class="appointment-form">
+    <h3>Qabulga yozilish formasi</h3>
+    <input id="patientName" placeholder="Bemorning ism familiyasi" required>
+    <input id="patientPhone" type="tel" placeholder="Telefon raqami" required>
+    <select id="patientDepartment" required>
+      <option value="">Kasallik yo‘nalishini tanlang</option>
+    </select>
+    <select id="patientDoctor" required>
+      <option value="">Doktorni tanlang</option>
+    </select>
+    <input id="patientDate" type="date" required>
+    <textarea id="patientMessage" placeholder="Qo‘shimcha ma'lumot (ixtiyoriy)"></textarea>
+    <label class="consent"><input type="checkbox" required> Ma'lumotlarimdan qabulni tashkil qilish uchun foydalanishga roziman.</label>
+    <button class="btn btn-primary full-btn">QABULGA YOZILISH ↗</button>
+  </form>
+</section>
+
+<!-- CONTACT -->
+<section class="contact-section" id="contact">
+  <span class="eyebrow">CONTACT US</span>
+  <h2>Biz bilan <span>bog‘laning</span></h2>
+  <p>Manzil: Andijon viloyati, O‘zbekiston</p>
+  <a href="tel:+998900000000" class="btn btn-primary">📞 +998 90 000 00 00</a>
+</section>
+
+</main>
+
+<footer>
+  <a href="#home" class="logo">MEDI<span>CARE</span><small>PREMIUM HOSPITAL</small></a>
+  <p>© 2026 MEDICARE PREMIUM HOSPITAL</p>
+  <a href="#home">Yuqoriga ↑</a>
+</footer>
+
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
